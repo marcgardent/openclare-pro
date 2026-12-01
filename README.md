@@ -13,3 +13,14 @@ It is being set up: nothing is for sale yet.
 
 - The Community add-on and the engine: <https://github.com/marcgardent/openclare>
 - Support for openclare PRO: the [issues](../../issues) of this repository.
+
+<p align="center">
+  <a href="https://ludopant.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="brand/ludopant-white.svg">
+      <img src="brand/ludopant.svg" alt="Ludopant Creative Studio" width="120">
+    </picture>
+  </a>
+  <br>
+  A product of <a href="https://ludopant.com/">Ludopant Creative Studio</a>.
+</p>
